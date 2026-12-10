@@ -1,0 +1,18 @@
+@host = http://localhost:5148
+
+### Criar lançamento
+POST {{host}}/lancamentos
+Content-Type: application/json
+
+### Listar lançamentos
+GET {{host}}/lancamentos
+Accept: application/json
+
+{
+  "descricao": "Mercado",
+  "valor": 150.50,
+  "tipo": 2,
+  "data": "2026-12-10"
+}
+
+###
